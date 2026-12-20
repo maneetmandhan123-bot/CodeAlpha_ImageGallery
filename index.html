@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore Beautiful Photographs</p>
+    </header>
+
+    <main>
+
+        <div class="filters" role="group" aria-label="Filter images by category">
+
+            <button type="button" class="filter active" data-filter="all" aria-pressed="true">
+                All
+            </button>
+
+            <button type="button" class="filter" data-filter="landscape" aria-pressed="false">
+                Landscapes
+            </button>
+
+            <button type="button" class="filter" data-filter="water" aria-pressed="false">
+                Water
+            </button>
+
+        </div>
+
+        <div class="gallery">
+
+            <button type="button" class="image" data-category="landscape" aria-label="Open Nature image">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Nature" loading="lazy">
+            </button>
+
+            <button type="button" class="image" data-category="landscape" aria-label="Open Mountains image">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Mountains" loading="lazy">
+            </button>
+
+            <button type="button" class="image" data-category="water" aria-label="Open Beach image">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Beach" loading="lazy">
+            </button>
+
+            <button type="button" class="image" data-category="water" aria-label="Open Ocean image">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600" alt="Ocean" loading="lazy">
+            </button>
+
+            <button type="button" class="image" data-category="landscape" aria-label="Open Sunset image">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Sunset" loading="lazy">
+            </button>
+
+            <button type="button" class="image" data-category="landscape" aria-label="Open Forest image">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Forest" loading="lazy">
+            </button>
+
+        </div>
+
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true" inert>
+
+        <button type="button" class="lb-btn lb-close" aria-label="Close">&times;</button>
+
+        <button type="button" class="lb-btn lb-prev" aria-label="Previous image">&#8249;</button>
+
+        <figure>
+            <img id="lb-img" src="" alt="">
+            <figcaption id="lb-caption"></figcaption>
+        </figure>
+
+        <button type="button" class="lb-btn lb-next" aria-label="Next image">&#8250;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
